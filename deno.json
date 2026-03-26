@@ -1,0 +1,9 @@
+{
+    "tasks": {
+        "serve": "deno --watch --allow-all main.js",
+        "db:init": "deno --allow-all ./tasks/db-init.js"
+    },
+    "imports": {
+        "@db/sqlite": "jsr:@db/sqlite@^0.12"
+    }
+}
